@@ -1,0 +1,7 @@
+$kind: http-request
+description: StartFragment`Gets all tasks with the priority "High"`EndFragment
+url: https://task-management-system-1goe.onrender.com/api/tasks?priority=High
+method: GET
+queryParams:
+  priority: High
+order: 8000

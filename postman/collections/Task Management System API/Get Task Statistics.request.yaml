@@ -1,0 +1,5 @@
+$kind: http-request
+description: StartFragment`Gets summary statistics (counts/totals) for the tasks.`EndFragment
+url: https://task-management-system-1goe.onrender.com/api/tasks/stats
+method: GET
+order: 11000

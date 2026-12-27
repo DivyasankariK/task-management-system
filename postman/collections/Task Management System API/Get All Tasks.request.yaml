@@ -1,0 +1,7 @@
+$kind: http-request
+description: ""
+url: https://task-management-system-1goe.onrender.com/api/tasks
+method: GET
+auth:
+  type: noauth
+order: 3000

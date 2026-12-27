@@ -1,0 +1,7 @@
+$kind: http-request
+description: StartFragment`Gets all tasks sorted from newest to oldest.`EndFragment
+url: https://task-management-system-1goe.onrender.com/api/tasks?sort=latest
+method: GET
+queryParams:
+  sort: latest
+order: 10000

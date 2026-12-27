@@ -1,0 +1,7 @@
+$kind: http-request
+description: '`Gets all tasks with the status "Pending".`'
+url: https://task-management-system-1goe.onrender.com/api/tasks?status=Pending
+method: GET
+queryParams:
+  status: Pending
+order: 7000

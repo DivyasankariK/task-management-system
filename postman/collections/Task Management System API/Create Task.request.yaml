@@ -1,0 +1,17 @@
+$kind: http-request
+url: https://task-management-system-1goe.onrender.com/api/tasks
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Postman Collection Test\",\r
+
+    \    \"description\": \"Testing saved API collection\",\r
+
+    \    \"status\": \"Pending\",\r
+
+    \    \"priority\": \"Medium\"\r
+
+    }"
+order: 1000
