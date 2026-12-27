@@ -1,21 +1,22 @@
 # Task Management System
 
 ## Project Description
-A Task Management REST API developed using Node.js, Express.js and MongoDB. It allows users to create, view, update, delete, search and filter tasks.
+A Task Management REST API developed using Node.js, Express.js and MongoDB. It allows users to create, view, update, delete, search and filter tasks through RESTful API endpoints.
 
 ## Technologies Used
 - Node.js
 - Express.js
-- MongoDB
+- MongoDB Atlas
 - Mongoose
 - JavaScript
 - Postman
 - dotenv
+- Render (Deployment)
 
 ## Features
 1. Create a new task.
 2. View all tasks.
-3. View a single task.
+3. View a single task by ID.
 4. Update task details.
 5. Delete a task.
 6. Filter tasks by status.
@@ -27,25 +28,35 @@ A Task Management REST API developed using Node.js, Express.js and MongoDB. It a
 
 ## Installation and Setup
 
-1. Clone the repository.
-2. Open the project folder.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/DivyasankariK/task-management-system.git
+```
+
+2. Open the project folder:
+
+```bash
+cd task-management-system
+```
+
 3. Install dependencies:
 
 ```bash
 npm install
 ```
 
-4. Create a `.env` file:
+4. Create a `.env` file in the root directory:
 
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 ```
 
-5. Start the server:
+5. Start the development server:
 
 ```bash
-npx nodemon server.js
+npm run dev
 ```
 
 ## API Endpoints
@@ -58,8 +69,8 @@ npx nodemon server.js
 | GET | /api/tasks/:id | View one task |
 | PATCH | /api/tasks/:id | Update task |
 | DELETE | /api/tasks/:id | Delete task |
-| GET | /api/tasks?status=Pending | Filter status |
-| GET | /api/tasks?priority=High | Filter priority |
+| GET | /api/tasks?status=Pending | Filter by status |
+| GET | /api/tasks?priority=High | Filter by priority |
 | GET | /api/tasks?search=assignment | Search tasks |
 | GET | /api/tasks?sort=latest | Sort tasks |
 | GET | /api/tasks/stats | Task statistics |
@@ -73,17 +84,23 @@ npx nodemon server.js
 - createdAt
 - updatedAt
 
-Default status: Pending
+**Default status:** Pending
 
-Default priority: Medium
+**Default priority:** Medium
 
-## Testing
+## Postman API Testing
+
 All API endpoints are tested using Postman.
 
+The Postman collection is available in the `postman` folder of this repository.
+
+[View GitHub Repository](https://github.com/DivyasankariK/task-management-system)
+
 ## Deployment
-- Database: MongoDB Atlas
-- Hosting: Render
-- Live API URL: To be added after deployment.
+
+- **Database:** MongoDB Atlas
+- **Hosting:** Render
+- **Live API URL:** https://task-management-system-1goe.onrender.com
 
 ## AI Usage Note
 AI tools were used for learning, understanding code, debugging and project guidance. The project code was reviewed and tested during development.
